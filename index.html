@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Breakout Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="game">
+    <h1>BREAKOUT</h1>
+
+    <section class="hud">
+      <p>Score: <span id="score">0</span></p>
+      <p>Lives: <span id="lives">3</span></p>
+      <p>Level: <span id="level">1</span></p>
+    </section>
+
+    <canvas id="gameCanvas" width="700" height="500"></canvas>
+
+    <div class="buttons">
+      <button id="startBtn">Start Game</button>
+      <button id="restartBtn">Restart</button>
+    </div>
+
+    <p>Use ← → or A / D to move. Press Space to pause.</p>
+  </main>
+
+  <script src="index.js"></script>
+</body>
+</html>
